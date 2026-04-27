@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/martinpitt/umockdev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "umockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "umockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa"
+        }
+      ],
+      "purl": "pkg:rpm/umockdev@0.19.4-1",
+      "type": "library",
+      "version": "0.19.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d"
+        }
+      ],
+      "name": "umockdev-0.19.4.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "umockdev-0.19.4.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/martinpitt/umockdev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "umockdev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "umockdev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.19.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa"
+        }
+      ],
+      "purl": "pkg:rpm/umockdev@0.19.4-1",
+      "type": "library",
+      "version": "0.19.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:martinpitt:umockdev:*:*:*:*:*:*:*:*",
+      "reason": "github martinpitt/umockdev"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:umockdev:umockdev:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "chrpath",
+      "gcc",
+      "glib2-devel",
+      "gobject-introspection-devel",
+      "gtk-doc",
+      "libgudev1-devel",
+      "libpcap-devel",
+      "meson",
+      "systemd-devel",
+      "systemd-udev",
+      "vala"
+    ],
+    "Requires": [
+      "umockdev(x86-64) = 0.19.4-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/umockdev@0.19.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa",
+  "metadata_format": 2,
+  "package_dir": "umockdev",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/umockdev.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "umockdev-0.19.4.tar.xz",
+        "gost12": "db1ed5314342abdf7018a7ba1bbc493c456fbfe663c4036e81230848543ebbf8",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "umockdev-0.19.4.tar.xz",
+        "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
+        "sha256": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d",
+        "size": 498200,
+        "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
+        "wanted": "umockdev-0.19.4.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.19.4-1",
+    "gost12": "8a716a45b72e2d04092868a2c2807db7f8706f2cae1fe3fd731803ff547aaa14",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "umockdev",
+    "preprocessed_sha256": "1b6f73ed271494360f480eddff40c9c47663897a5717b636061c7d73f0e7ae7e",
+    "release": "1",
+    "sha256": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664",
+    "summary": "Mock hardware devices for testing",
+    "url": "https://github.com/martinpitt/umockdev",
+    "version": "0.19.4"
+  },
+  "upstream_hints": {
+    "github": [
+      "martinpitt/umockdev"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

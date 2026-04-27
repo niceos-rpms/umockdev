@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "umockdev-0.19.4.tar.xz",
+      "gost12": "db1ed5314342abdf7018a7ba1bbc493c456fbfe663c4036e81230848543ebbf8",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "umockdev-0.19.4.tar.xz",
+      "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
+      "sha256": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d",
+      "size": 498200,
+      "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
+      "wanted": "umockdev-0.19.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "umockdev",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.19.4-1",
+    "name": "umockdev",
+    "release": "1",
+    "version": "0.19.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "umockdev.spec",
+    "gost12": "8a716a45b72e2d04092868a2c2807db7f8706f2cae1fe3fd731803ff547aaa14",
+    "preprocessed_sha256": "1b6f73ed271494360f480eddff40c9c47663897a5717b636061c7d73f0e7ae7e",
+    "sha256": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+  }
+}
