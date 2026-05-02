@@ -26,7 +26,7 @@
       "vala"
     ],
     "Requires": [
-      "umockdev(x86-64) = 0.19.4-1"
+      "umockdev(x86-64) = 0.19.7-1"
     ]
   },
   "generator": {
@@ -35,7 +35,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/umockdev@0.19.4-1"
+    "purl_rpm": "pkg:rpm/umockdev@0.19.7-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -45,13 +45,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa",
+  "lock_sha256": "7958b250bdf2c4abc941350f5a214a0a03555e07ca22aabbeb15182fc0eab49b",
   "metadata_format": 2,
   "package_dir": "umockdev",
   "package_dir_policy": "spec-basename",
@@ -73,16 +73,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "umockdev-0.19.4.tar.xz",
-        "gost12": "db1ed5314342abdf7018a7ba1bbc493c456fbfe663c4036e81230848543ebbf8",
+        "dst_name": "umockdev-0.19.7.tar.xz",
+        "gost12": "546f6d04a68511498b241a76e069023cf87f06fdb5e9650a87389275e7064659",
         "index": 0,
         "kind": "Source",
-        "pool_path": "umockdev-0.19.4.tar.xz",
-        "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
-        "sha256": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d",
-        "size": 498200,
-        "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
-        "wanted": "umockdev-0.19.4.tar.xz"
+        "pool_path": "umockdev-0.19.7.tar.xz",
+        "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.7/umockdev-0.19.7.tar.xz",
+        "sha256": "c8f72e151913bc0e94c575f8f12109082f72392442b28ed8ea47a0a379210870",
+        "size": 499296,
+        "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.7/umockdev-0.19.7.tar.xz",
+        "wanted": "umockdev-0.19.7.tar.xz"
       }
     ],
     "patches_total": 0,
@@ -91,16 +91,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "0.19.4-1",
-    "gost12": "8a716a45b72e2d04092868a2c2807db7f8706f2cae1fe3fd731803ff547aaa14",
+    "evr": "0.19.7-1",
+    "gost12": "a778b28bd568f9773963363f22470007c8106725a33ac942384c91573a171c2a",
     "license": "LGPL-2.1-or-later",
     "name_tag": "umockdev",
-    "preprocessed_sha256": "1b6f73ed271494360f480eddff40c9c47663897a5717b636061c7d73f0e7ae7e",
+    "preprocessed_sha256": "7b501031f5b885bb0ca22d3af45c5a6886a3e863939ba955806682b1656d8d2d",
     "release": "1",
-    "sha256": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664",
+    "sha256": "35f3597111b99c71e3684dcf4e269dea6f3cd3adae3690c394dcd23c9c0a65e1",
     "summary": "Mock hardware devices for testing",
     "url": "https://github.com/martinpitt/umockdev",
-    "version": "0.19.4"
+    "version": "0.19.7"
   },
   "upstream_hints": {
     "github": [

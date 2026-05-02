@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.19.4-1"
+          "value": "0.19.7-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+          "value": "35f3597111b99c71e3684dcf4e269dea6f3cd3adae3690c394dcd23c9c0a65e1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa"
+          "value": "7958b250bdf2c4abc941350f5a214a0a03555e07ca22aabbeb15182fc0eab49b"
         }
       ],
-      "purl": "pkg:rpm/umockdev@0.19.4-1",
+      "purl": "pkg:rpm/umockdev@0.19.7-1",
       "type": "library",
-      "version": "0.19.4-1"
+      "version": "0.19.7-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d"
+          "content": "c8f72e151913bc0e94c575f8f12109082f72392442b28ed8ea47a0a379210870"
         }
       ],
-      "name": "umockdev-0.19.4.tar.xz",
+      "name": "umockdev-0.19.7.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz"
+          "value": "https://github.com/martinpitt/umockdev/releases/download/0.19.7/umockdev-0.19.7.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "umockdev-0.19.4.tar.xz"
+          "value": "umockdev-0.19.7.tar.xz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.19.4-1"
+          "value": "0.19.7-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+          "value": "35f3597111b99c71e3684dcf4e269dea6f3cd3adae3690c394dcd23c9c0a65e1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "dad298ce5415eb24bb0e3eeeea01cc30ddfbdcdab688e73e1040b3cc40c1f7fa"
+          "value": "7958b250bdf2c4abc941350f5a214a0a03555e07ca22aabbeb15182fc0eab49b"
         }
       ],
-      "purl": "pkg:rpm/umockdev@0.19.4-1",
+      "purl": "pkg:rpm/umockdev@0.19.7-1",
       "type": "library",
-      "version": "0.19.4-1"
+      "version": "0.19.7-1"
     },
     "tools": [
       {

@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "umockdev-0.19.4.tar.xz",
-      "gost12": "db1ed5314342abdf7018a7ba1bbc493c456fbfe663c4036e81230848543ebbf8",
+      "dst_name": "umockdev-0.19.7.tar.xz",
+      "gost12": "546f6d04a68511498b241a76e069023cf87f06fdb5e9650a87389275e7064659",
       "index": 0,
       "kind": "Source",
-      "pool_path": "umockdev-0.19.4.tar.xz",
-      "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
-      "sha256": "b2014eb0835be508ddf0cdbdd682e33b3daefa6aab5b24c5b326f46f9db8706d",
-      "size": 498200,
-      "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.4/umockdev-0.19.4.tar.xz",
-      "wanted": "umockdev-0.19.4.tar.xz"
+      "pool_path": "umockdev-0.19.7.tar.xz",
+      "remote_url": "https://github.com/martinpitt/umockdev/releases/download/0.19.7/umockdev-0.19.7.tar.xz",
+      "sha256": "c8f72e151913bc0e94c575f8f12109082f72392442b28ed8ea47a0a379210870",
+      "size": 499296,
+      "token": "https://github.com/martinpitt/umockdev/releases/download/0.19.7/umockdev-0.19.7.tar.xz",
+      "wanted": "umockdev-0.19.7.tar.xz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "umockdev",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.19.4-1",
+    "evr": "0.19.7-1",
     "name": "umockdev",
     "release": "1",
-    "version": "0.19.4"
+    "version": "0.19.7"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "umockdev.spec",
-    "gost12": "8a716a45b72e2d04092868a2c2807db7f8706f2cae1fe3fd731803ff547aaa14",
-    "preprocessed_sha256": "1b6f73ed271494360f480eddff40c9c47663897a5717b636061c7d73f0e7ae7e",
-    "sha256": "6072f64c07b10f41d843956529423b542504ce61ab15f14aae70dd576b447664"
+    "gost12": "a778b28bd568f9773963363f22470007c8106725a33ac942384c91573a171c2a",
+    "preprocessed_sha256": "7b501031f5b885bb0ca22d3af45c5a6886a3e863939ba955806682b1656d8d2d",
+    "sha256": "35f3597111b99c71e3684dcf4e269dea6f3cd3adae3690c394dcd23c9c0a65e1"
   }
 }
