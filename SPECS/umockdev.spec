@@ -1,5 +1,5 @@
 Name:           umockdev
-Version:        0.19.4
+Version:        0.19.7
 Release:        1%{?dist}
 Summary:        Mock hardware devices for testing
 Summary(ru):    Макеты аппаратных устройств для тестирования
@@ -95,5 +95,14 @@ find %{buildroot} -type f -name '*.bs' -size 0 -delete
 %{_datadir}/vala/vapi/umockdev-1.0.vapi
 
 %changelog
+* Sat May 02 2026 NiceOS Team <support@niceos.ru> - 0.19.7-1
+- EN: * Update umockdev to 0.19.7
+* Refresh upstream source tarball and checksum
+* Re-run %check for tty/pty and ioctl behavior changes
+- RU: * Обновить umockdev до 0.19.7
+* Обновить исходный tarball и контрольную сумму
+* Повторно прогнать %check из-за изменений поведения tty/pty и ioctl
+
+
 * Wed Jan 28 2026 NiceOS Team <niceos@ncsgp.ru> - 0.19.4-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
